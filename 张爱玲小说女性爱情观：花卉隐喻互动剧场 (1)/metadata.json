@@ -1,0 +1,5 @@
+{
+  "name": "张爱玲小说女性爱情观：花卉隐喻互动剧场",
+  "description": "基于张爱玲文学作品的花卉隐喻互动剧场，通过手势互动探索女性爱情观。",
+  "requestFramePermissions": ["camera"]
+}
